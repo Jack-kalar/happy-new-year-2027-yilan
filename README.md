@@ -14,5 +14,6 @@
 - **第 6 幕（终幕）· 3D 流光「2027」星环**：可 360° 拖拽旋转的立体「2027」雕塑 + 艺术书法体 `To 镱蓝 ✦` 与 `— jinfu` 落款 + 轻柔水滴/气泡按钮音效 + 点击放烟花 + 一键满屏蓝烟花雨 + **「拆开 2027 好运签」**（8 支定制签文）+ **「放飞心愿灯」**。
 
 ### 打开与分享方式
-1. **本机试听预览**：直接双击 [`双击直接运行.bat`](双击直接运行.bat) 或 [`index.html`](index.html)（全套实录音效已内嵌在单文件中，仅 290 KB，开箱即响）。
-2. **生成国内直连永久链接（推荐 · 10 秒完成）**：打开 https://pages.edgeone.ai/drop ，直接将本文件夹中的 [`index.html`](index.html) 拖入即可免费生成腾讯云国内边缘加速 HTTPS 链接，微信内直接点开秒看。
+1. **腾讯云 EdgeOne 链接（国内直连）**：https://yilan-2027.edgeone.dev?eo_token=394834d3205bd3c69b9681e57a79b4ea&eo_time=1798704248 （默认域名预览链接每次有效 3 小时，发给朋友前可在控制台 https://console.tencentcloud.com/edgeone/makers/project/makers-yn8pmvart4ou/index 点 **Preview** 一键刷新最新 3 小时链接，或绑定自定义域名永久有效）
+2. **GitHub Pages 永久链接**：https://jack-kalar.github.io/happy-new-year-2027-yilan/ （源码仓库：https://github.com/Jack-kalar/happy-new-year-2027-yilan ）
+3. **本机试听预览**：直接双击 [`双击直接运行.bat`](双击直接运行.bat) 或 [`index.html`](index.html)（全套实录音效已内嵌在单文件中，仅 290 KB，开箱即响）。
