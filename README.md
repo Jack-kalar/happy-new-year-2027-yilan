@@ -16,5 +16,5 @@
 ### 打开与分享方式（三平台均已同步至最新音效版）
 1. **国内 `.cn` 永久直连链接（艾可秀 · 微信/手机秒开，无 3 小时限制）**：https://www.axxiu.cn/project/CvIgRytw/
 2. **GitHub Pages 永久纯净链接（无任何平台角标/弹窗）**：https://jack-kalar.github.io/happy-new-year-2027-yilan/ （源码仓库：https://github.com/Jack-kalar/happy-new-year-2027-yilan ）
-3. **腾讯云 EdgeOne 链接（纯净无弹窗 · 每次预览有效 3 小时）**：https://yilan-2027.edgeone.dev?eo_token=f5b7e865b2dfd26edf5d38b5fb48f946&eo_time=1798705623 （零点前发给朋友可在控制台 https://console.tencentcloud.com/edgeone/makers/project/makers-yn8pmvart4ou/index 点 **Preview** 一键刷新最新 3 小时链接，或绑定自定义域名永久有效）
+3. **腾讯云 EdgeOne 链接（纯净无弹窗 · 每次预览有效 3 小时）**：https://yilan-2027.edgeone.dev?eo_token=4cf4e729e21ca559318724d9e3093455&eo_time=1798707871 （零点前发给朋友可在控制台 https://console.tencentcloud.com/edgeone/makers/project/makers-yn8pmvart4ou/index 点 **Preview** 一键刷新最新 3 小时链接，或绑定自定义域名永久有效）
 4. **本机试听预览**：直接双击 [`双击直接运行.bat`](双击直接运行.bat) 或 [`index.html`](index.html)（全套实录音效已内嵌在单文件中，开箱即响）。
