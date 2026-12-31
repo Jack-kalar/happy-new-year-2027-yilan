@@ -13,7 +13,8 @@
 - **第 5 幕 · 精密 3D 机械天文钟 → 人群齐喊 3·2·1 新年快乐 → 满屏超大蓝烟花 & 满天小烟花**：罗马数字与 3 枚咬合旋转金色镂空齿轮组成的精密天文钟表走过 `23:59:54 → 55 → 56 → 57`，还差最后三秒切入立体 `3 · 2 · 1` 并伴随真实人群齐喊「三、二、一、新年快乐！」与温暖欢呼掌声；零点先轰然绽放一朵铺满整块屏幕的超大「镱蓝」烟花，紧接着 16 束灵动小烟花点亮漫天夜空。
 - **第 6 幕（终幕）· 3D 流光「2027」星环**：可 360° 拖拽旋转的立体「2027」雕塑 + 艺术书法体 `To 镱蓝 ✦` 与 `— jinfu` 落款 + 轻柔水滴/气泡按钮音效 + 点击放烟花 + 一键满屏蓝烟花雨 + **「拆开 2027 好运签」**（8 支定制签文）+ **「放飞心愿灯」**。
 
-### 打开与分享方式
-1. **腾讯云 EdgeOne 链接（国内直连）**：https://yilan-2027.edgeone.dev?eo_token=394834d3205bd3c69b9681e57a79b4ea&eo_time=1798704248 （默认域名预览链接每次有效 3 小时，发给朋友前可在控制台 https://console.tencentcloud.com/edgeone/makers/project/makers-yn8pmvart4ou/index 点 **Preview** 一键刷新最新 3 小时链接，或绑定自定义域名永久有效）
-2. **GitHub Pages 永久链接**：https://jack-kalar.github.io/happy-new-year-2027-yilan/ （源码仓库：https://github.com/Jack-kalar/happy-new-year-2027-yilan ）
-3. **本机试听预览**：直接双击 [`双击直接运行.bat`](双击直接运行.bat) 或 [`index.html`](index.html)（全套实录音效已内嵌在单文件中，仅 290 KB，开箱即响）。
+### 打开与分享方式（三平台均已同步至最新音效版）
+1. **国内 `.cn` 永久直连链接（艾可秀 · 微信/手机秒开，无 3 小时限制）**：https://www.axxiu.cn/project/CvIgRytw/
+2. **GitHub Pages 永久纯净链接（无任何平台角标/弹窗）**：https://jack-kalar.github.io/happy-new-year-2027-yilan/ （源码仓库：https://github.com/Jack-kalar/happy-new-year-2027-yilan ）
+3. **腾讯云 EdgeOne 链接（纯净无弹窗 · 每次预览有效 3 小时）**：https://yilan-2027.edgeone.dev?eo_token=f5b7e865b2dfd26edf5d38b5fb48f946&eo_time=1798705623 （零点前发给朋友可在控制台 https://console.tencentcloud.com/edgeone/makers/project/makers-yn8pmvart4ou/index 点 **Preview** 一键刷新最新 3 小时链接，或绑定自定义域名永久有效）
+4. **本机试听预览**：直接双击 [`双击直接运行.bat`](双击直接运行.bat) 或 [`index.html`](index.html)（全套实录音效已内嵌在单文件中，开箱即响）。
